@@ -6,7 +6,7 @@ export const articles = [
 		englishHeadline: "Prime Minister announces a new economic plan",
 		description: "The government has introduced a new strategy...",
 		timeAgo: "1 hour ago",
-		image: "/images/news-1.jpg",
+		image: "/images/demoimage.webp",
 
 		publishers: ["The Kathmandu Post", "Onlinekhabar", "Setopati"],
 
@@ -23,7 +23,7 @@ export const articles = [
 		englishHeadline: "Digital payments are growing in Nepal",
 		description: "Digital payment adoption continues to increase...",
 		timeAgo: "2 hours ago",
-		image: "/images/news-2.jpg",
+		image: "/images/demoimage.webp",
 		publishers: ["Onlinekhabar", "TechPana"],
 		whyItMatters: {
 			title: "Why it matters",
@@ -37,7 +37,7 @@ export const articles = [
 		englishHeadline: "Nepal secures another international cricket victory",
 		description: "The national team delivered an impressive performance...",
 		timeAgo: "3 hours ago",
-		image: "/images/news-3.jpg",
+		image: "/images/demoimages.webp",
 		publishers: ["The Kathmandu Post", "ESPNcricinfo"],
 		whyItMatters: {
 			title: "Why it matters",

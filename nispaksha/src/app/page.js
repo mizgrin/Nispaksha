@@ -22,10 +22,10 @@ export default function Home() {
 
 				<p className="mt-3 text-[#aaa28e]">Welcome to Nispaksha.</p>
 				<TopStory articles={articles} />
-				<WhyItMatters
+				{/* <WhyItMatters
 					title={article.whyItMatters.headline}
 					description={article.whyItMatters.description}
-				/>
+				/> */}
 				{/* <NewsStory article={articles} /> */}
 			</section>
 		</main>

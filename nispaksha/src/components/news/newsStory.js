@@ -1,6 +1,15 @@
+import Image from "next/image";
 function NewsStory({ article }) {
 	return (
 		<article className="border-b border-gray-700 py-6">
+			<figure className="relative aspect-video w-full overflow-hidden rounded-lg">
+				<Image
+					src={article.image}
+					alt={article.headline}
+					className="h-full w-full object-cover"
+					layout="fill"
+				/>
+			</figure>
 			<span className="text-sm uppercase text-orange-400">
 				{article.category}
 			</span>
